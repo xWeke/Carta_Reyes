@@ -31,8 +31,7 @@ window.CONFIG = {
         "Como sé que el presupuesto no es infinito y que una buena parte ya está comprometida con cierta " +
         "lista de trece deseos, os lo pongo fácil: cada regalo lleva su enlace, para que no tengáis que " +
         "dar vueltas por las tiendas con los camellos en doble fila.\n" +
-        "Y si esta carta cae en manos de alguien muy especial (sabe perfectamente quién es), que sepa " +
-        "que es una lista **ORIENTATIVA**, pero cualquier detalle será bienvenido.",
+        "Es una lista **ORIENTATIVA**, pero cualquier detalle será bienvenido.",
       despedida: "Con mucho cariño,",
       posdata:
         "P. D.: Os dejaré turrón y agua para los camellos. Si sobra presupuesto después de la lista de Andrea, ya sabéis dónde estoy.",

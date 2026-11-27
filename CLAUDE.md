@@ -16,7 +16,7 @@ publicar). Textos y conversación en **español**.
   miniaturas (`crearGrupo()` en app.js). Ahora: Perfumes, Relojes, Otros.
 - Fotos en `assets/`. casio.com da 403 a curl/Playwright → el usuario pega las imágenes. Quitar
   `?srsltid=…` y rastros de búsqueda de los enlaces (Amazon → `amazon.es/dp/ASIN`).
-- Orden de scripts: `config.js` → `app.js`. Subir `?v=N` (ahora 28) en `index.html` tras cambios.
+- Orden de scripts: `config.js` → `app.js`. Subir `?v=N` (ahora 29) en `index.html` tras cambios.
 
 ## Animación de apertura
 Web Animations API encadenadas (`await a.finished`), solo `transform`/`opacity`:

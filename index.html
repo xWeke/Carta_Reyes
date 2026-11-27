@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#070d24">
+  <title>Cartas a los Reyes Magos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=28">
+</head>
+<body>
+  <!-- Cielo de fondo -->
+  <div class="cielo" aria-hidden="true">
+    <div id="estrellas"></div>
+    <div class="oriente">
+      <span class="oriente-cola"></span>
+      <span class="oriente-halo"></span>
+      <svg class="oriente-estrella" viewBox="0 0 100 100">
+        <path d="M50 0 C53 38 62 47 100 50 C62 53 53 62 50 100 C47 62 38 53 0 50 C38 47 47 38 50 0Z" />
+      </svg>
+    </div>
+    <svg class="dunas" viewBox="0 0 1440 220" preserveAspectRatio="none">
+      <path class="duna-lejos" d="M0 150 C220 90 420 120 640 135 C860 150 1040 85 1240 105 C1340 115 1400 130 1440 125 V220 H0Z" />
+      <path class="duna-cerca" d="M0 190 C180 150 360 160 560 180 C760 200 900 150 1100 160 C1260 168 1360 185 1440 175 V220 H0Z" />
+    </svg>
+  </div>
+
+  <!-- Escena 1: los sobres -->
+  <main class="escena-sobre" id="escena-sobre">
+    <div class="sobres" id="sobres"></div>
+    <p class="pista">Elige una carta y toca su sello</p>
+  </main>
+
+  <template id="tpl-sobre">
+    <div class="sobre-item">
+      <div class="sobre-flota">
+        <div class="sobre">
+          <div class="sobre-fondo"></div>
+          <div class="carta-mini"><span class="carta-mini-texto">Queridos Reyes…</span></div>
+          <div class="bolsillo"><span class="para"></span></div>
+          <div class="solapa"></div>
+          <button class="sello">
+            <span class="mitad izq"><span class="disco"><svg class="emblema" viewBox="0 0 24 24"><path d="M4 17 2.5 7.5 8 11l4-7 4 7 5.5-3.5L20 17Z"/><rect x="4" y="18.5" width="16" height="2" rx="1"/></svg></span></span>
+            <span class="mitad der"><span class="disco"><svg class="emblema" viewBox="0 0 24 24"><path d="M4 17 2.5 7.5 8 11l4-7 4 7 5.5-3.5L20 17Z"/><rect x="4" y="18.5" width="16" height="2" rx="1"/></svg></span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </template>
+
+  <!-- Escena 2: la carta abierta -->
+  <section class="escena-carta" id="escena-carta" hidden>
+    <article class="carta" id="carta">
+      <header class="carta-cabecera">
+        <svg class="corona" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17 2.5 7.5 8 11l4-7 4 7 5.5-3.5L20 17Z"/><rect x="4" y="18.5" width="16" height="2" rx="1"/></svg>
+        <p class="antetitulo" id="antetitulo"></p>
+        <h1 class="saludo" id="saludo"></h1>
+      </header>
+      <div class="cuerpo" id="cuerpo"></div>
+
+      <h2 class="titulo-lista"><span>✦</span> Mi lista de deseos <span>✦</span></h2>
+      <div id="lista"></div>
+
+      <footer class="firma">
+        <p class="despedida" id="despedida"></p>
+        <p class="nombre-firma" id="firma"></p>
+        <p class="posdata" id="posdata"></p>
+      </footer>
+    </article>
+  </section>
+
+  <button class="volver" id="volver" hidden>✉ Volver a los sobres</button>
+
+  <script src="config.js?v=28"></script>
+  <script src="app.js?v=28"></script>
+</body>
+</html>
